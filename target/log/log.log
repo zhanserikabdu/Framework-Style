@@ -688,3 +688,48 @@
 2025-11-16 14:09:25 INFO  - Text Field 'Username Input' :: Typing 'standard_user'
 2025-11-16 14:09:25 INFO  - Text Field 'Password Input' :: Typing 'secret_sauce'
 2025-11-16 14:09:26 INFO  - Button 'Login button' :: Clicking
+2025-11-16 14:25:07 DEBUG - Got browser profile options from settings file: 
+{disable-popup-blocking=true, profile.default_content_settings.popups=0, download.prompt_for_download=false, intl.accept_languages=en, safebrowsing.enabled=true, download.default_directory=./downloads}
+2025-11-16 14:25:07 DEBUG - Got browser logging preferences from settings file: 
+{Performance=All}
+2025-11-16 14:25:10 DEBUG - Set '300' timeout in seconds for loading of pages
+2025-11-16 14:25:10 DEBUG - Set '300' timeout in seconds for loading of pages
+2025-11-16 14:25:10 DEBUG - Set async javascript execution timeout '10' in seconds
+2025-11-16 14:25:10 DEBUG - Set async javascript execution timeout '10' in seconds
+2025-11-16 14:25:10 INFO  - Browser 'CHROME' ready...
+2025-11-16 14:25:10 INFO  - Maximizing browser window
+2025-11-16 14:25:10 INFO  - Browser 'CHROME' ready...
+2025-11-16 14:25:10 INFO  - Maximizing browser window
+2025-11-16 14:25:11 INFO  - Navigate to url - 'https://www.saucedemo.com/'
+2025-11-16 14:25:11 INFO  - Navigate to url - 'https://www.saucedemo.com/'
+2025-11-16 14:25:12 INFO  - Label 'Swag Labs' :: Waiting for element to be displayed
+2025-11-16 14:25:12 INFO  - Label 'Swag Labs' :: Waiting for element to be displayed
+2025-11-16 14:25:12 DEBUG - Set '300' timeout in seconds for loading of pages
+2025-11-16 14:25:12 DEBUG - Set async javascript execution timeout '10' in seconds
+2025-11-16 14:25:12 INFO  - Browser 'CHROME' ready...
+2025-11-16 14:25:12 INFO  - Maximizing browser window
+2025-11-16 14:25:13 INFO  - Navigate to url - 'https://www.saucedemo.com/'
+2025-11-16 14:25:15 INFO  - Text Field 'Username Input' :: Typing 'Zhanserik'
+2025-11-16 14:25:15 INFO  - Text Field 'Username Input' :: Typing 'standard_user'
+2025-11-16 14:25:15 INFO  - Text Field 'Password Input' :: Typing 'secret_sauce'
+2025-11-16 14:25:15 INFO  - Text Field 'Password Input' :: Typing 'Abdu'
+2025-11-16 14:25:16 INFO  - Text Field 'Password Input' :: Clearing
+2025-11-16 14:25:16 INFO  - Text Field 'Password Input' :: Typing ' '
+2025-11-16 14:25:16 INFO  - Button 'Login button' :: Clicking
+2025-11-16 14:25:16 INFO  - Button 'Login button' :: Clicking
+2025-11-16 14:25:17 INFO  - Label 'Swag Labs' :: Waiting for element to be displayed
+2025-11-16 14:25:17 INFO  - Text Field 'Username Input' :: Typing 'Zhanserik'
+2025-11-16 14:25:17 INFO  - Text Field 'Error message' :: Getting text from element
+2025-11-16 14:25:17 INFO  - Text Field 'Error message' :: Element's text: [Epic sadface: Username and password do not match any user in this service]
+2025-11-16 14:25:17 INFO  - Text Field 'Error message' :: Getting text from element
+2025-11-16 14:25:17 INFO  - Text Field 'Error message' :: Element's text: [Epic sadface: Username and password do not match any user in this service]
+2025-11-16 14:25:17 INFO  - Text Field 'Password Input' :: Typing 'Abdu'
+2025-11-16 14:25:18 INFO  - Text Field 'Username Input' :: Clearing
+2025-11-16 14:25:18 INFO  - Text Field 'Username Input' :: Typing ' '
+2025-11-16 14:25:18 INFO  - Text Field 'Password Input' :: Clearing
+2025-11-16 14:25:18 INFO  - Text Field 'Password Input' :: Typing ' '
+2025-11-16 14:25:19 INFO  - Button 'Login button' :: Clicking
+2025-11-16 14:25:19 INFO  - Text Field 'Error message' :: Getting text from element
+2025-11-16 14:25:19 INFO  - Text Field 'Error message' :: Element's text: [Epic sadface: Username and password do not match any user in this service]
+2025-11-16 14:25:19 INFO  - Text Field 'Error message' :: Getting text from element
+2025-11-16 14:25:19 INFO  - Text Field 'Error message' :: Element's text: [Epic sadface: Username and password do not match any user in this service]

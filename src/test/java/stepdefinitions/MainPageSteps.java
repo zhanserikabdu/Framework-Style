@@ -42,7 +42,7 @@ public class MainPageSteps {
     public void checkTheErrorUsername() {
         Assert.assertTrue(
                 mainPage.getErrorMessageText().contains("Username is required"),
-                "Error message is incorrect or not displayed."+
+                "Expected error message 'Username is required' but got: " +
                         mainPage.getErrorMessageText()
         );
     }
