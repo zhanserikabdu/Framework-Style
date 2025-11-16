@@ -10,7 +10,7 @@ public class MainPageSteps {
 
     @Given("the user is on the Login page")
     public void loginPage(){
-        mainPage.state().isDisplayed();
+        mainPage.state().waitForDisplayed();
     }
 
     @When("type {string} into username field")
@@ -40,17 +40,19 @@ public class MainPageSteps {
 
     @Then("check the error messages: Username is required")
     public void checkTheErrorUsername() {
-        Assert.assertFalse(
+        Assert.assertTrue(
                 mainPage.getErrorMessageText().contains("Username is required"),
-                "Error message is incorrect or not displayed."
+                "Error message is incorrect or not displayed."+
+                        mainPage.getErrorMessageText()
         );
     }
 
     @Then("check the error messages: Password is required")
     public void checkTheErrorPassword() {
-        Assert.assertFalse(
+        Assert.assertTrue(
                 mainPage.getErrorMessageText().contains("Password is required"),
-                "Error message is incorrect or not displayed."
+                "Expected error message 'Password is required' but got: "
+                        + mainPage.getErrorMessageText()
         );
     }
 }
