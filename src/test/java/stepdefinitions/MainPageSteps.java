@@ -8,32 +8,37 @@ import org.testng.Assert;
 public class MainPageSteps {
     private final MainPage mainPage = new MainPage();
 
-    @When("Type {string} into username field")
+    @Given("the user is on the Login page")
+    public void loginPage(){
+        mainPage.state().isDisplayed();
+    }
+
+    @When("type {string} into username field")
     public void typeUsername(String data){
         mainPage.usernameInput(data);
     }
 
-    @When("Type {string} into password field")
+    @And("type {string} into password field")
     public void typePassword(String data){
         mainPage.passwordInput(data);
     }
 
-    @And("Clear the username input")
+    @And("clear the username input")
     public void clearUsername(){
         mainPage.usernameClear();
     }
 
-    @And("Clear the password input")
+    @And("clear the password input")
     public void clearPassword(){
         mainPage.passwordClear();
     }
 
-    @And("Hit the Login button")
+    @And("hit the Login button")
     public void clickButton(){
         mainPage.clickLoginButton();
     }
 
-    @Then("Check the error messages: Username is required")
+    @Then("check the error messages: Username is required")
     public void checkTheErrorUsername() {
         Assert.assertFalse(
                 mainPage.getErrorMessageText().contains("Username is required"),
@@ -41,7 +46,7 @@ public class MainPageSteps {
         );
     }
 
-    @Then("Check the error messages: Password is required")
+    @Then("check the error messages: Password is required")
     public void checkTheErrorPassword() {
         Assert.assertFalse(
                 mainPage.getErrorMessageText().contains("Password is required"),

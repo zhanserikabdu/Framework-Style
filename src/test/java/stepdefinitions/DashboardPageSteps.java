@@ -8,7 +8,7 @@ public class DashboardPageSteps {
 
     private final DashboardPage dashboardPage = new DashboardPage();
 
-   @Then("Validation the tittle Swag Labs in the dashboard")
+   @Then("validation the tittle Swag Labs in the dashboard")
    public void isResultDisplayed() {
        Assert.assertTrue(dashboardPage.isSwagLabsListDisplayed(),
                "Swag Labs is not displayed");
